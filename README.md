@@ -1,6 +1,7 @@
 # Recipe Management System
 
-C# console application for Part A of Software Development Practice.
+C# console application for Software Development Practice. Part B starts from
+the completed Part A project.
 It supports a recipe catalogue, shopping list, cooking plan, removal history
 and cooking instructions using the five required collections.
 
@@ -18,6 +19,6 @@ Use an interactive terminal to run the console menu.
 
 ## Tests
 
-All 90 xUnit tests pass, covering the five collections and component interactions.
+The 90 Part A xUnit tests pass, covering the five collections and component interactions.
 
-Part B features will be completed in the later assignment.
+Part B features are pending.
