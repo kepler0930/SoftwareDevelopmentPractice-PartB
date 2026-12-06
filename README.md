@@ -22,3 +22,4 @@ Use an interactive terminal to run the console menu.
 The 90 Part A xUnit tests pass, covering the five collections and component interactions.
 
 Part B menu options 15 and 16 search by title and ingredient.
+Option 17 lists the recipes with the most protein.
